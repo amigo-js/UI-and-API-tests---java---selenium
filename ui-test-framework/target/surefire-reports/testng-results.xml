@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-18T00:33:33 CEST" name="UI Automation Test Suite" finished-at="2025-09-18T00:33:54 CEST" duration-ms="20840">
+    <groups>
+    </groups>
+    <test started-at="2025-09-18T00:33:33 CEST" name="Chrome Browser Tests" finished-at="2025-09-18T00:33:54 CEST" duration-ms="20840">
+      <class name="com.automation.tests.Task2_UI">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.automation.tests.Task2_UI@4f6ee6e4]" started-at="2025-09-18T00:33:41 CEST" name="setUp" finished-at="2025-09-18T00:33:41 CEST" duration-ms="503" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyNumberOfNestedDivsUnderSiblings()[pri:0, instance:com.automation.tests.Task2_UI@4f6ee6e4]" started-at="2025-09-18T00:33:41 CEST" name="verifyNumberOfNestedDivsUnderSiblings" finished-at="2025-09-18T00:33:43 CEST" duration-ms="1499" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNumberOfNestedDivsUnderSiblings -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.Task2_UI@4f6ee6e4]" started-at="2025-09-18T00:33:43 CEST" name="tearDown" finished-at="2025-09-18T00:33:43 CEST" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automation.tests.Task2_UI -->
+      <class name="com.automation.tests.Task3_UI">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.automation.tests.Task3_UI@4466af20]" started-at="2025-09-18T00:33:43 CEST" name="setUp" finished-at="2025-09-18T00:33:43 CEST" duration-ms="465" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyButtonValuesChangeAfterClickingGreenButton()[pri:0, instance:com.automation.tests.Task3_UI@4466af20]" started-at="2025-09-18T00:33:43 CEST" name="verifyButtonValuesChangeAfterClickingGreenButton" finished-at="2025-09-18T00:33:45 CEST" duration-ms="1692" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyButtonValuesChangeAfterClickingGreenButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.Task3_UI@4466af20]" started-at="2025-09-18T00:33:45 CEST" name="tearDown" finished-at="2025-09-18T00:33:45 CEST" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.automation.tests.Task3_UI@4466af20]" started-at="2025-09-18T00:33:45 CEST" name="setUp" finished-at="2025-09-18T00:33:46 CEST" duration-ms="498" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyCoordinatesOfDefiniebas7AndIuvaret7()[pri:0, instance:com.automation.tests.Task3_UI@4466af20]" started-at="2025-09-18T00:33:46 CEST" name="verifyCoordinatesOfDefiniebas7AndIuvaret7" finished-at="2025-09-18T00:33:48 CEST" duration-ms="2088" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCoordinatesOfDefiniebas7AndIuvaret7 -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.Task3_UI@4466af20]" started-at="2025-09-18T00:33:48 CEST" name="tearDown" finished-at="2025-09-18T00:33:48 CEST" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.automation.tests.Task3_UI@4466af20]" started-at="2025-09-18T00:33:48 CEST" name="setUp" finished-at="2025-09-18T00:33:48 CEST" duration-ms="449" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyEachValueInAmetColumn()[pri:0, instance:com.automation.tests.Task3_UI@4466af20]" started-at="2025-09-18T00:33:48 CEST" name="verifyEachValueInAmetColumn" finished-at="2025-09-18T00:33:50 CEST" duration-ms="1529" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEachValueInAmetColumn -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.Task3_UI@4466af20]" started-at="2025-09-18T00:33:50 CEST" name="tearDown" finished-at="2025-09-18T00:33:50 CEST" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.automation.tests.Task3_UI@4466af20]" started-at="2025-09-18T00:33:50 CEST" name="setUp" finished-at="2025-09-18T00:33:50 CEST" duration-ms="518" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyThirdRowDiceretColumnValue()[pri:0, instance:com.automation.tests.Task3_UI@4466af20]" started-at="2025-09-18T00:33:50 CEST" name="verifyThirdRowDiceretColumnValue" finished-at="2025-09-18T00:33:52 CEST" duration-ms="1505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyThirdRowDiceretColumnValue -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.Task3_UI@4466af20]" started-at="2025-09-18T00:33:52 CEST" name="tearDown" finished-at="2025-09-18T00:33:52 CEST" duration-ms="81" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.automation.tests.Task3_UI@4466af20]" started-at="2025-09-18T00:33:52 CEST" name="setUp" finished-at="2025-09-18T00:33:53 CEST" duration-ms="464" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyTotalCellsExcludingHeader()[pri:0, instance:com.automation.tests.Task3_UI@4466af20]" started-at="2025-09-18T00:33:53 CEST" name="verifyTotalCellsExcludingHeader" finished-at="2025-09-18T00:33:54 CEST" duration-ms="1494" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTotalCellsExcludingHeader -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.Task3_UI@4466af20]" started-at="2025-09-18T00:33:54 CEST" name="tearDown" finished-at="2025-09-18T00:33:54 CEST" duration-ms="76" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automation.tests.Task3_UI -->
+      <class name="com.automation.tests.Task1_UI">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.automation.tests.Task1_UI@1dde4cb2]" started-at="2025-09-18T00:33:33 CEST" name="setUp" finished-at="2025-09-18T00:33:34 CEST" duration-ms="1007" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyTextAfterClickingStart()[pri:0, instance:com.automation.tests.Task1_UI@1dde4cb2]" started-at="2025-09-18T00:33:34 CEST" name="verifyTextAfterClickingStart" finished-at="2025-09-18T00:33:41 CEST" duration-ms="6558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTextAfterClickingStart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.Task1_UI@1dde4cb2]" started-at="2025-09-18T00:33:41 CEST" name="tearDown" finished-at="2025-09-18T00:33:41 CEST" duration-ms="86" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automation.tests.Task1_UI -->
+    </test> <!-- Chrome Browser Tests -->
+  </suite> <!-- UI Automation Test Suite -->
+</testng-results>

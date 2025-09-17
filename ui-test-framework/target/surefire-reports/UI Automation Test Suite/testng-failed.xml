@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [UI Automation Test Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="2" parallel="tests" name="Chrome Browser Tests(failed)" verbose="0">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="com.automation.tests.Task3_UI">
+        <methods>
+          <include name="verifyButtonValuesChangeAfterClickingGreenButton"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.automation.tests.Task3_UI -->
+    </classes>
+  </test> <!-- Chrome Browser Tests(failed) -->
+</suite> <!-- Failed suite [UI Automation Test Suite] -->
